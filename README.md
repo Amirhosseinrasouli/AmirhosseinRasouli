@@ -23,14 +23,14 @@ I'm passionate about learning new technologies, experimenting with creative idea
 
 <p>
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Adobe_Photoshop_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
-  <img src="https://skillicons.dev/icons?i=html" />
-  <img src="https://skillicons.dev/icons?i=css" />
-  <img src="https://skillicons.dev/icons?i=wordpress" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/HTML5_Badge.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
+  <img src="https://skillicons.dev/icons?i=WordPress"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Adobe_Premiere_Pro_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Adobe_After_Effects_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="49"/>
-  <img src="https://skillicons.dev/icons?i=cs" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="43"/>
 </p>
 
 ### 🌱 Currently Learning
