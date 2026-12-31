@@ -39,10 +39,10 @@ I'm passionate about learning new technologies, experimenting with creative idea
   </a>
   &nbsp;&nbsp;
   <a href="https://t.me/Amirhossein_R121">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" />
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4"/>
   </a>
   &nbsp;&nbsp;
   <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://icons8.com/icon/qyRpAggnV0zH/gmail" width="32" />
+    <img src="https://icons8.com/icon/qyRpAggnV0zH/gmail"/>
   </a>
 </p>
