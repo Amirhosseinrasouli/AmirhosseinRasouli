@@ -22,11 +22,7 @@ I'm passionate about learning new technologies, experimenting with creative idea
 ## 🛠️ Tech Stack & Skills
 
 <p>
-  <img src="https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" />
-  <img src="https://img.shields.io/badge/Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-00005B?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF" />
-  <img src="https://img.shields.io/badge/After_Effects-00005B?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF" />
-  <img src="https://skillicons.dev/icons?i=html,css,wordpress,python,cs" />
+  <img src="https://skillicons.dev/icons?i=ps,html,css,wordpress,pr,ae,ai,python,cs" />
 </p>
 
 ### 🌱 Currently Learning
@@ -39,7 +35,7 @@ I'm passionate about learning new technologies, experimenting with creative idea
 
 <p>
   <a href="https://www.linkedin.com/in/Amirhosseinrasouli86">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" />
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
   &nbsp;&nbsp;
   <a href="https://t.me/Amirhossein_R121">
@@ -47,6 +43,6 @@ I'm passionate about learning new technologies, experimenting with creative idea
   </a>
   &nbsp;&nbsp;
   <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" />
+    <img src="https://icons8.com/icon/qyRpAggnV0zH/gmail" width="32" />
   </a>
 </p>
