@@ -22,7 +22,15 @@ I'm passionate about learning new technologies, experimenting with creative idea
 ## 🛠️ Tech Stack & Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ps,html,css,wordpress,pr,ae,ai,python,cs" />
+  <img src="https://skillicons.dev/icons?i=ps" />
+  <img src="https://skillicons.dev/icons?i=html" />
+  <img src="https://skillicons.dev/icons?i=css" />
+  <img src="https://skillicons.dev/icons?i=wordpress" />
+  <img src="https://skillicons.dev/icons?i=pr" />
+  <img src="https://skillicons.dev/icons?i=ae" />
+  <img src="https://skillicons.dev/icons?i=ai" />
+  <img src="https://skillicons.dev/icons?i=py" />
+  <img src="https://skillicons.dev/icons?i=cs" />
 </p>
 
 ### 🌱 Currently Learning
