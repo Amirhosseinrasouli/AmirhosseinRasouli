@@ -43,6 +43,6 @@ I'm passionate about learning new technologies, experimenting with creative idea
   </a>
   &nbsp;&nbsp;
   <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="40"/>
+    <img src="[https://skillicons.dev/icons?i=gmail](https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)" width="40"/>
   </a>
 </p>
