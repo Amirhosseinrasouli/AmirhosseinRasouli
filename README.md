@@ -35,14 +35,14 @@ I'm passionate about learning new technologies, experimenting with creative idea
 
 <p>
   <a href="https://www.linkedin.com/in/Amirhosseinrasouli86">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://t.me/Amirhossein_R121">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4"/>
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40"/>
   </a>
   &nbsp;&nbsp;
   <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://icons8.com/icon/qyRpAggnV0zH/gmail"/>
+    <img src="https://skillicons.dev/icons?i=gmail" width="40"/>
   </a>
 </p>
