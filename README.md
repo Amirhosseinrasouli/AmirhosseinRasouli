@@ -25,12 +25,12 @@ I'm passionate about learning new technologies, experimenting with creative idea
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Adobe_Photoshop_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/HTML5_Badge.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
-  <img src="https://skillicons.dev/icons?i=WordPress"/>
+  <img src="https://skillicons.dev/icons?i=wordpress"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Adobe_Premiere_Pro_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Adobe_After_Effects_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="43"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="46"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/csharp.png" width="42"/>
 </p>
 
 ### 🌱 Currently Learning
@@ -44,15 +44,7 @@ I'm passionate about learning new technologies, experimenting with creative idea
 ## 📫 Connect with Me
 
 <p>
-  <a href="https://www.linkedin.com/in/Amirhosseinrasouli86">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
-  </a>
-  
-  <a href="https://t.me/Amirhossein_R121">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" width="42"/>
-  </a>
-  
-  <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
-  </a>
+  <a href="https://www.linkedin.com/in/Amirhosseinrasouli86"><img src="https://skillicons.dev/icons?i=linkedin" width="40" style="display:block;"/></a>
+  <a href="https://t.me/Amirhossein_R121"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg" width="42" style="display:block;"/></a>
+  <a href="mailto:amirhosseinrasouli1312@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="47" style="display:block;"/></a>
 </p>
