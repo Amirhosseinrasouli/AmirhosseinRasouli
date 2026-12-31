@@ -22,21 +22,23 @@ I'm passionate about learning new technologies, experimenting with creative idea
 ## 🛠️ Tech Stack & Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ps" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Adobe_Photoshop_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
   <img src="https://skillicons.dev/icons?i=html" />
   <img src="https://skillicons.dev/icons?i=css" />
   <img src="https://skillicons.dev/icons?i=wordpress" />
-  <img src="https://skillicons.dev/icons?i=pr" />
-  <img src="https://skillicons.dev/icons?i=ae" />
-  <img src="https://skillicons.dev/icons?i=ai" />
-  <img src="https://skillicons.dev/icons?i=py" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Adobe_Premiere_Pro_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Adobe_After_Effects_CC_2026_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="49"/>
   <img src="https://skillicons.dev/icons?i=cs" />
 </p>
 
 ### 🌱 Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,figma" />
+  <img src="https://skillicons.dev/icons?i=js" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="50"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="30"/>
 </p>
 
 ## 📫 Connect with Me
@@ -47,10 +49,10 @@ I'm passionate about learning new technologies, experimenting with creative idea
   </a>
   
   <a href="https://t.me/Amirhossein_R121">
-    <img src="https://img.icons8.com/?size=100&id=oWiuH0jFiU0R&format=png&color=000000" width="45"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" width="42"/>
   </a>
   
   <a href="mailto:amirhosseinrasouli1312@gmail.com">
-    <img src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000" width="45"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="47"/>
   </a>
 </p>
